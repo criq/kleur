@@ -6,7 +6,7 @@
 		"php": ">=8.4",
 		"ext-curl": "*",
 		"ext-json": "*",
-		"criq/katu": "^4",
+		"criq/katu": "^8",
 		"mischiefcollective/colorjizz": "@stable"
 	},
 	"minimum-stability": "dev",
